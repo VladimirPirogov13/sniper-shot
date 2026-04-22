@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sniper Shot — Торговые боты</title>
+    <link rel="stylesheet" href="/static/style.css?v=73">
+    <script src="/static/vendor/lightweight-charts.js"></script>
+</head>
+<body>
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <svg class="sb-logo" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/></svg>
+            <span class="sb-title">Sniper Shot</span>
+            <button class="sb-toggle" id="sb-toggle">«</button>
+        </div>
+        <nav class="sidebar-nav" id="sidebar-nav">
+
+            <!-- HOME -->
+            <div class="nav-item nav-home" data-route="home" data-panel="panel-home" title="Главная">
+                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
+                <span class="nav-label">Главная</span>
+            </div>
+
+            <div class="nav-section-label">Рынки</div>
+
+            <!-- BTC -->
+            <div class="nav-group" data-group="btc">
+                <div class="nav-group-header">
+                    <svg class="nav-icon nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="6 9 12 15 18 9"/></svg>
+                    <span class="nav-asset">BTC</span>
+                    <span class="nav-asset-dot" style="background:#c96442"></span>
+                </div>
+                <div class="nav-group-items">
+                    <div class="nav-item nav-sub" data-route="btc/m5"  data-panel="panel-scalper-live"><span class="nav-tf">M5</span><span class="nav-badge" data-market-status="btc/m5">—</span></div>
+                    <div class="nav-item nav-sub" data-route="btc/m15" data-panel="panel-scalper-15m"><span class="nav-tf">M15</span><span class="nav-badge" data-market-status="btc/m15">—</span></div>
+                    <div class="nav-item nav-sub" data-route="btc/1h"  data-panel="panel-btc-1h"><span class="nav-tf">1H</span><span class="nav-badge stub">wip</span></div>
+                    <div class="nav-item nav-sub" data-route="btc/4h"  data-panel="panel-btc-4h"><span class="nav-tf">4H</span><span class="nav-badge stub">wip</span></div>
+                </div>
+            </div>
+
+            <!-- ETH -->
+            <div class="nav-group" data-group="eth">
+                <div class="nav-group-header">
+                    <svg class="nav-icon nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="6 9 12 15 18 9"/></svg>
+                    <span class="nav-asset">ETH</span>
+                    <span class="nav-asset-dot" style="background:#8b8d96"></span>
+                </div>
+                <div class="nav-group-items">
+                    <div class="nav-item nav-sub" data-route="eth/m5"  data-panel="panel-eth-m5"><span class="nav-tf">M5</span><span class="nav-badge" data-market-status="eth/m5">—</span></div>
+                    <div class="nav-item nav-sub" data-route="eth/m15" data-panel="panel-eth-m15"><span class="nav-tf">M15</span><span class="nav-badge stub">wip</span></div>
+                    <div class="nav-item nav-sub" data-route="eth/1h"  data-panel="panel-eth-1h"><span class="nav-tf">1H</span><span class="nav-badge stub">wip</span></div>
+                    <div class="nav-item nav-sub" data-route="eth/4h"  data-panel="panel-eth-4h"><span class="nav-tf">4H</span><span class="nav-badge stub">wip</span></div>
+                </div>
+            </div>
+
+            <!-- SOL -->
+            <div class="nav-group" data-group="sol">
+                <div class="nav-group-header">
+                    <svg class="nav-icon nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="6 9 12 15 18 9"/></svg>
+                    <span class="nav-asset">SOL</span>
+                    <span class="nav-asset-dot" style="background:#9945ff"></span>
+                </div>
+                <div class="nav-group-items">
+                    <div class="nav-item nav-sub" data-route="sol/m5"  data-panel="panel-sol-m5"><span class="nav-tf">M5</span><span class="nav-badge stub">wip</span></div>
+                    <div class="nav-item nav-sub" data-route="sol/m15" data-panel="panel-sol-m15"><span class="nav-tf">M15</span><span class="nav-badge stub">wip</span></div>
+                    <div class="nav-item nav-sub" data-route="sol/1h"  data-panel="panel-sol-1h"><span class="nav-tf">1H</span><span class="nav-badge stub">wip</span></div>
+                    <div class="nav-item nav-sub" data-route="sol/4h"  data-panel="panel-sol-4h"><span class="nav-tf">4H</span><span class="nav-badge stub">wip</span></div>
+                </div>
+            </div>
+
+            <!-- XRP -->
+            <div class="nav-group" data-group="xrp">
+                <div class="nav-group-header">
+                    <svg class="nav-icon nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="6 9 12 15 18 9"/></svg>
+                    <span class="nav-asset">XRP</span>
+                    <span class="nav-asset-dot" style="background:#23292f"></span>
+                </div>
+                <div class="nav-group-items">
+                    <div class="nav-item nav-sub" data-route="xrp/m5"  data-panel="panel-xrp-m5"><span class="nav-tf">M5</span><span class="nav-badge stub">wip</span></div>
+                    <div class="nav-item nav-sub" data-route="xrp/m15" data-panel="panel-xrp-m15"><span class="nav-tf">M15</span><span class="nav-badge stub">wip</span></div>
+                    <div class="nav-item nav-sub" data-route="xrp/1h"  data-panel="panel-xrp-1h"><span class="nav-tf">1H</span><span class="nav-badge stub">wip</span></div>
+                    <div class="nav-item nav-sub" data-route="xrp/4h"  data-panel="panel-xrp-4h"><span class="nav-tf">4H</span><span class="nav-badge stub">wip</span></div>
+                </div>
+            </div>
+
+            <div class="nav-divider"></div>
+            <div class="nav-section-label">Знания</div>
+            <div class="nav-item nav-edu" data-route="edu/methodology" data-panel="panel-edu" title="Как работает бот — методика и формулы">
+                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14l-4-3H6a2 2 0 0 1-2-2V5z"/><path d="M8 8h8M8 12h5"/></svg>
+                <span class="nav-label">Методика</span>
+            </div>
+
+            <div class="nav-divider"></div>
+            <div class="nav-section-label">Архив</div>
+            <div class="nav-item nav-archive" data-route="archive/joystick-live" data-panel="panel-joystick-live" title="Joystick LIVE (архивная стратегия)">
+                <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4"/></svg>
+                <span class="nav-label">Joystick LIVE</span>
+            </div>
+        </nav>
+        <div class="sidebar-footer">
+            <div class="sb-stats" id="summary-stats">—</div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <div class="panel active" id="panel-home"><div class="loading">Загрузка...</div></div>
+
+        <!-- Real strategies (reuse existing DOM ids) -->
+        <div class="panel" id="panel-scalper-live"><div class="loading">Загрузка...</div></div>
+        <div class="panel" id="panel-scalper-15m"><div class="loading">Загрузка...</div></div>
+        <div class="panel" id="panel-joystick-live"><div class="loading">Загрузка...</div></div>
+        <div class="panel" id="panel-edu"><div class="loading">Загрузка...</div></div>
+
+        <!-- Placeholders -->
+        <div class="panel" id="panel-btc-1h"></div>
+        <div class="panel" id="panel-btc-4h"></div>
+        <div class="panel" id="panel-eth-m5"></div>
+        <div class="panel" id="panel-eth-m15"></div>
+        <div class="panel" id="panel-eth-1h"></div>
+        <div class="panel" id="panel-eth-4h"></div>
+        <div class="panel" id="panel-sol-m5"></div>
+        <div class="panel" id="panel-sol-m15"></div>
+        <div class="panel" id="panel-sol-1h"></div>
+        <div class="panel" id="panel-sol-4h"></div>
+        <div class="panel" id="panel-xrp-m5"></div>
+        <div class="panel" id="panel-xrp-m15"></div>
+        <div class="panel" id="panel-xrp-1h"></div>
+        <div class="panel" id="panel-xrp-4h"></div>
+    </main>
+
+    <script src="/static/app.js?v=73"></script>
+</body>
+</html>

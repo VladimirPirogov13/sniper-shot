@@ -1,0 +1,51 @@
+# ── Secrets ──────────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+secrets/
+*.key
+*.pem
+
+# ── Runtime data ─────────────────────────────────────────────────────────────
+data/
+!data/.gitkeep
+logs/
+*.log
+*.log.gz
+nohup.out
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+htmlcov/
+.coverage
+.coverage.*
+
+# ── Editor / OS ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ── Backups ──────────────────────────────────────────────────────────────────
+*.bak
+*.bak-*
+*.orig
+
+# ── Claude / agent ───────────────────────────────────────────────────────────
+.claude/
